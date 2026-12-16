@@ -65,4 +65,4 @@ exportexport async function onRequestPost({ request, env }) {
   }
   const text = (data.content || []).map((c) => c.text || "").join("");
   return json({ text });
-}￼Enter
+}
